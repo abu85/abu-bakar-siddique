@@ -5,8 +5,6 @@ categories: Exploration
 tags: [eDNA, metabarcoding, biomonitoring, Sweden, SMN, data standards]
 ---
 
-# From bottlenecks to a shared roadmap: what Sweden's metabarcoding community asked for
-
 *Reflections from a group discussion at the Swedish Metabarcoding Network (SMN) meeting, December 2026*
 
 DNA metabarcoding and environmental DNA (eDNA) have moved from proof of concept to methods that national programmes are seriously considering. In Sweden, the Swedish Environmental Protection Agency (Naturvårdsverket) funded eight research projects on DNA methods for environmental monitoring, sharing about SEK 38 million, with work running into 2022–2023 [1]. In March 2026 the **Swedish Metabarcoding Network (SMN)** launched to bring together researchers and data producers working with eDNA and metabarcoding, with a focus on making processed data reusable through the SBDI ASV portal and GBIF [2, 3]. SMN is funded by SciLifeLab, and its partners include SBDI, GBIF Sweden, NRM, SLU, KTH, Station Linné and NorBAF [3].
