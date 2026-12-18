@@ -90,6 +90,8 @@ flowchart LR
 ---
 
 ## 3. At a glance
+![](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*cUR9DX5qEQB74rtSaO_TaA.png)
+Outline: Decision tree to pick best AI model for your project (source: medium.com)
 
 | Domain | Workhorse methods | Rising / state-of-the-art (2023–2026) |
 |---|---|---|
