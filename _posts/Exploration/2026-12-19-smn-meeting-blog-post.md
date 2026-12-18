@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "From bottlenecks to a shared roadmap: what Sweden's metabarcoding community asked for"
+date: 2026-12-10
 categories: Exploration
 tags: [eDNA, metabarcoding, biomonitoring, Sweden, SMN, data standards]
 ---
